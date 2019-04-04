@@ -1,0 +1,2 @@
+Welcome to the Developer wiki!
+ Hi this is mujahid Hussain Student of Mcs Department Shah abdul Latif University Khairpur Sindh Pakistan Is any one wants something like a software or database designs and much more about that so can easily contact wiht me my whatsapp number is 03083927214.
